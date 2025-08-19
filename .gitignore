@@ -1,3 +1,5 @@
+
+# VS
 bin/
 /obj/
 /.vs/
@@ -16,3 +18,12 @@ bin/
 **/*.mgcb.bin
 **/bin/
 **/obj/
+
+
+# --- GIMP autosave / temp
+*.xc~        # Backup temp files
+*.xcfgz      # Sometimes created as compressed backups
+*.gimp-*     # Autosave, temp metadata
+
+# --- GIMP swap (scratch space, can be very large)
+*.swap

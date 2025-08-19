@@ -1,0 +1,42 @@
+# --- Text normalization (good hygiene)
+* text=auto
+
+# --- Game assets (store via LFS)
+# Images (sources)
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.tga filter=lfs diff=lfs merge=lfs -text
+*.bmp filter=lfs diff=lfs merge=lfs -text
+
+# Audio
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.ogg filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
+
+# Fonts & shaders
+*.ttf filter=lfs diff=lfs merge=lfs -text
+*.otf filter=lfs diff=lfs merge=lfs -text
+# HLSL effects
+*.fx  filter=lfs diff=lfs merge=lfs -text
+
+# Big source art (lock to avoid merge hell)
+*.psd filter=lfs diff=lfs merge=lfs -text lockable
+*.kra filter=lfs diff=lfs merge=lfs -text lockable
+*.blend filter=lfs diff=lfs merge=lfs -text lockable
+*.xcf filter=lfs diff=lfs merge=lfs -text lockable
+
+# Atlases / sprite sheets
+*.atlas filter=lfs diff=lfs merge=lfs -text
+*.spr   filter=lfs diff=lfs merge=lfs -text
+
+# GIMP project files (large, binary, non-mergeable → track in LFS)
+*.xcf filter=lfs diff=lfs merge=lfs -text lockable
+*.xcf.bz2 filter=lfs diff=lfs merge=lfs -text lockable
+
+# --- DO NOT TRACK compiled content; build these locally
+# (Keep them out with .gitignore; included here as documentation)
+# *.xnb  (MonoGame compiled content)
+
+
