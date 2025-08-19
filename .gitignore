@@ -1,29 +1,66 @@
-
-# VS
-bin/
-/obj/
-/.vs/
-/*.user
+# --- Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+*.user
 *.suo
 *.userprefs
 *.psess
-*.DotSettings.user
+*.vsp
+*.vspx
+*.pidb
+*.svclog
+*.opendb
 *.cache
 *.orig
 *.log
 *.tmp
 [Oo]ut/
+
+# Build & test artifacts
+[Bb]uild/
+[Ll]ogs/
+TestResults/
+*.Coverage
+*.coverage
+*.coveragexml
+
+# Rider / ReSharper (optional—remove if you want these tracked)
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet (optional—safe to keep out)
+packages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Launch settings (machine-specific)
 **/Properties/launchSettings.json
-# content pipeline junk if MonoGame:
+
+# --- MonoGame / Content pipeline
+Content/bin/
+Content/obj/
 **/*.mgcb.bin
-**/bin/
-**/obj/
+*.xnb
+# NOTE: keep *.mgcb tracked (they are source, not outputs)
 
+# --- OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# --- GIMP autosave / temp
-*.xc~        # Backup temp files
-*.xcfgz      # Sometimes created as compressed backups
-*.gimp-*     # Autosave, temp metadata
+# --- Editors (optional to track; whitelist specific files if you like)
+.vscode/
+# !.vscode/extensions.json
+# !.vscode/settings.json
+# !.vscode/tasks.json
+# !.vscode/launch.json
 
-# --- GIMP swap (scratch space, can be very large)
+# --- GIMP autosave / temp (real .xcf handled in .gitattributes via LFS)
+*.xc~
+*.xcfgz
+*.gimp-*
 *.swap
