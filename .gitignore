@@ -1,0 +1,18 @@
+bin/
+/obj/
+/.vs/
+/*.user
+*.suo
+*.userprefs
+*.psess
+*.DotSettings.user
+*.cache
+*.orig
+*.log
+*.tmp
+[Oo]ut/
+**/Properties/launchSettings.json
+# content pipeline junk if MonoGame:
+**/*.mgcb.bin
+**/bin/
+**/obj/
